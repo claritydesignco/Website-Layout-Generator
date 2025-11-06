@@ -1,0 +1,5 @@
+/* Using Tailwind CSS - minimal custom styles needed */
+
+#root {
+  min-height: 100vh;
+}
