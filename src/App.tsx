@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { QuestionForm } from './components/QuestionForm';
 import { LayoutDisplay } from './components/LayoutDisplay';
-import { LayoutOptions } from './types';
+import type { LayoutOptions } from './types';
 
 function App() {
   const [showLayout, setShowLayout] = useState(false);

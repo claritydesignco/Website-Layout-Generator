@@ -1,4 +1,4 @@
-import { ColorMood, ColorScheme } from '../types';
+import type { ColorMood, ColorScheme } from '../types';
 
 export const colorSchemes: Record<ColorMood, ColorScheme[]> = {
   blue: [

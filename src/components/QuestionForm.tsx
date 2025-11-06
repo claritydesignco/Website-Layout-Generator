@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { LayoutOptions, PageType, ContentType, VisualStyle, LayoutPreference, ColorMood } from '../types';
+import type { LayoutOptions } from '../types';
 
 interface QuestionFormProps {
   onGenerate: (options: LayoutOptions) => void;
@@ -21,12 +21,10 @@ export const QuestionForm = ({ onGenerate }: QuestionFormProps) => {
 
   const OptionCard = ({
     name,
-    value,
     selected,
     onClick
   }: {
     name: string;
-    value: string;
     selected: boolean;
     onClick: () => void;
   }) => (
@@ -65,37 +63,31 @@ export const QuestionForm = ({ onGenerate }: QuestionFormProps) => {
           <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
             <OptionCard
               name="Landing Page"
-              value="landing-page"
               selected={formData.pageType === 'landing-page'}
               onClick={() => setFormData({ ...formData, pageType: 'landing-page' })}
             />
             <OptionCard
               name="Portfolio"
-              value="portfolio"
               selected={formData.pageType === 'portfolio'}
               onClick={() => setFormData({ ...formData, pageType: 'portfolio' })}
             />
             <OptionCard
               name="Blog"
-              value="blog"
               selected={formData.pageType === 'blog'}
               onClick={() => setFormData({ ...formData, pageType: 'blog' })}
             />
             <OptionCard
               name="Dashboard"
-              value="dashboard"
               selected={formData.pageType === 'dashboard'}
               onClick={() => setFormData({ ...formData, pageType: 'dashboard' })}
             />
             <OptionCard
               name="Product Page"
-              value="product"
               selected={formData.pageType === 'product'}
               onClick={() => setFormData({ ...formData, pageType: 'product' })}
             />
             <OptionCard
               name="Contact Page"
-              value="contact"
               selected={formData.pageType === 'contact'}
               onClick={() => setFormData({ ...formData, pageType: 'contact' })}
             />
@@ -110,37 +102,31 @@ export const QuestionForm = ({ onGenerate }: QuestionFormProps) => {
           <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
             <OptionCard
               name="Hero with CTA"
-              value="hero-cta"
               selected={formData.contentType === 'hero-cta'}
               onClick={() => setFormData({ ...formData, contentType: 'hero-cta' })}
             />
             <OptionCard
               name="Features"
-              value="features"
               selected={formData.contentType === 'features'}
               onClick={() => setFormData({ ...formData, contentType: 'features' })}
             />
             <OptionCard
               name="Gallery"
-              value="gallery"
               selected={formData.contentType === 'gallery'}
               onClick={() => setFormData({ ...formData, contentType: 'gallery' })}
             />
             <OptionCard
               name="Text Content"
-              value="text-heavy"
               selected={formData.contentType === 'text-heavy'}
               onClick={() => setFormData({ ...formData, contentType: 'text-heavy' })}
             />
             <OptionCard
               name="Forms"
-              value="forms"
               selected={formData.contentType === 'forms'}
               onClick={() => setFormData({ ...formData, contentType: 'forms' })}
             />
             <OptionCard
               name="Pricing"
-              value="pricing"
               selected={formData.contentType === 'pricing'}
               onClick={() => setFormData({ ...formData, contentType: 'pricing' })}
             />
@@ -155,25 +141,21 @@ export const QuestionForm = ({ onGenerate }: QuestionFormProps) => {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             <OptionCard
               name="Minimal & Clean"
-              value="minimal"
               selected={formData.visualStyle === 'minimal'}
               onClick={() => setFormData({ ...formData, visualStyle: 'minimal' })}
             />
             <OptionCard
               name="Bold & Modern"
-              value="bold"
               selected={formData.visualStyle === 'bold'}
               onClick={() => setFormData({ ...formData, visualStyle: 'bold' })}
             />
             <OptionCard
               name="Soft & Elegant"
-              value="elegant"
               selected={formData.visualStyle === 'elegant'}
               onClick={() => setFormData({ ...formData, visualStyle: 'elegant' })}
             />
             <OptionCard
               name="Creative & Playful"
-              value="playful"
               selected={formData.visualStyle === 'playful'}
               onClick={() => setFormData({ ...formData, visualStyle: 'playful' })}
             />
@@ -188,31 +170,26 @@ export const QuestionForm = ({ onGenerate }: QuestionFormProps) => {
           <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
             <OptionCard
               name="Centered"
-              value="centered"
               selected={formData.layoutPreference === 'centered'}
               onClick={() => setFormData({ ...formData, layoutPreference: 'centered' })}
             />
             <OptionCard
               name="Full-Width"
-              value="full-width"
               selected={formData.layoutPreference === 'full-width'}
               onClick={() => setFormData({ ...formData, layoutPreference: 'full-width' })}
             />
             <OptionCard
               name="Sidebar"
-              value="sidebar"
               selected={formData.layoutPreference === 'sidebar'}
               onClick={() => setFormData({ ...formData, layoutPreference: 'sidebar' })}
             />
             <OptionCard
               name="Grid"
-              value="grid"
               selected={formData.layoutPreference === 'grid'}
               onClick={() => setFormData({ ...formData, layoutPreference: 'grid' })}
             />
             <OptionCard
               name="Surprise Me!"
-              value="surprise"
               selected={formData.layoutPreference === 'surprise'}
               onClick={() => setFormData({ ...formData, layoutPreference: 'surprise' })}
             />
@@ -227,37 +204,31 @@ export const QuestionForm = ({ onGenerate }: QuestionFormProps) => {
           <div className="grid grid-cols-2 md:grid-cols-6 gap-4">
             <OptionCard
               name="Blue 💙"
-              value="blue"
               selected={formData.colorMood === 'blue'}
               onClick={() => setFormData({ ...formData, colorMood: 'blue' })}
             />
             <OptionCard
               name="Purple 💜"
-              value="purple"
               selected={formData.colorMood === 'purple'}
               onClick={() => setFormData({ ...formData, colorMood: 'purple' })}
             />
             <OptionCard
               name="Green 💚"
-              value="green"
               selected={formData.colorMood === 'green'}
               onClick={() => setFormData({ ...formData, colorMood: 'green' })}
             />
             <OptionCard
               name="Warm 🧡"
-              value="warm"
               selected={formData.colorMood === 'warm'}
               onClick={() => setFormData({ ...formData, colorMood: 'warm' })}
             />
             <OptionCard
               name="Monochrome ⚫"
-              value="monochrome"
               selected={formData.colorMood === 'monochrome'}
               onClick={() => setFormData({ ...formData, colorMood: 'monochrome' })}
             />
             <OptionCard
               name="Random 🎨"
-              value="random"
               selected={formData.colorMood === 'random'}
               onClick={() => setFormData({ ...formData, colorMood: 'random' })}
             />

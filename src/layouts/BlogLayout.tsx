@@ -1,4 +1,4 @@
-import { ColorScheme } from '../types';
+import type { ColorScheme } from '../types';
 
 interface BlogLayoutProps {
   colorScheme: ColorScheme;

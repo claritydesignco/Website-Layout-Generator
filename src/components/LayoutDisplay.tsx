@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { LayoutOptions, ColorScheme, DeviceView } from '../types';
+import type { LayoutOptions, ColorScheme, DeviceView } from '../types';
 import { getRandomColorScheme } from '../utils/colorSchemes';
 import { HeroWithCTA } from '../layouts/HeroWithCTA';
 import { FeatureShowcase } from '../layouts/FeatureShowcase';
